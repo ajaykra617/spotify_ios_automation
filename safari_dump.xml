@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AppiumAUT>
+  <XCUIElementTypeApplication type="XCUIElementTypeApplication" name="Spotify" label="Spotify" enabled="true" visible="true" accessible="false" x="0" y="0" width="414" height="896" index="0" traits="" processId="1668" bundleId="com.spotify.client">
+    <XCUIElementTypeWindow type="XCUIElementTypeWindow" name="spotify-main-window" enabled="true" visible="true" accessible="false" x="0" y="0" width="414" height="896" index="0" traits="">
+      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="414" height="896" index="0" traits="">
+        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="414" height="896" index="0" traits="">
+          <XCUIElementTypeOther type="XCUIElementTypeOther" name="rootViewController container" enabled="true" visible="true" accessible="false" x="0" y="0" width="414" height="896" index="0" traits="">
+            <XCUIElementTypeOther type="XCUIElementTypeOther" name="App-Main-Content-View" enabled="true" visible="true" accessible="false" x="0" y="0" width="414" height="896" index="0" traits="">
+              <XCUIElementTypeOther type="XCUIElementTypeOther" name="barViewController container" enabled="true" visible="true" accessible="false" x="0" y="0" width="414" height="896" index="0" traits="">
+                <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="414" height="896" index="0" traits="">
+                  <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="414" height="896" index="0" traits="">
+                    <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="414" height="896" index="0" traits="">
+                      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="414" height="896" index="0" traits="">
+                        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="414" height="896" index="0" traits="">
+                          <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="414" height="896" index="0" traits="">
+                            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="414" height="896" index="0" traits="">
+                              <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="414" height="896" index="0" traits="">
+                                <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="414" height="896" index="0" traits="">
+                                  <XCUIElementTypeOther type="XCUIElementTypeOther" name="SearchUIContainerViewController.view" enabled="true" visible="true" accessible="false" x="0" y="0" width="414" height="896" index="0" traits="">
+                                    <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="414" height="144" index="0" traits="">
+                                      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="48" width="414" height="96" index="0" traits="">
+                                        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="56" width="414" height="80" index="0" traits="">
+                                          <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="56" width="414" height="32" index="0" traits="">
+                                            <XCUIElementTypeOther type="XCUIElementTypeOther" name="SearchBarSearch" enabled="true" visible="true" accessible="false" x="16" y="56" width="382" height="32" index="0" traits="">
+                                              <XCUIElementTypeTextView type="XCUIElementTypeTextView" value="Taylor Swift" name="SearchBarSearch.TextField" enabled="true" visible="true" accessible="true" x="22" y="56" width="292" height="32" index="0" traits="">
+                                                <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Vertical scroll bar, 1 page" label="Vertical scroll bar, 1 page" enabled="true" visible="false" accessible="false" x="281" y="56" width="30" height="32" index="0" traits="Adjustable">
+                                                  <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="308" y="17" width="3" height="36" index="0" traits=""/>
+                                                </XCUIElementTypeOther>
+                                                <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Horizontal scroll bar, 1 page" label="Horizontal scroll bar, 1 page" enabled="true" visible="false" accessible="false" x="22" y="69" width="292" height="16" index="1" traits="Adjustable">
+                                                  <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="-20" y="82" width="36" height="3" index="0" traits=""/>
+                                                </XCUIElementTypeOther>
+                                              </XCUIElementTypeTextView>
+                                              <XCUIElementTypeButton type="XCUIElementTypeButton" name="SearchBarSearch.ClearButton" label="Clear text" enabled="true" visible="true" accessible="true" x="318" y="61" width="17" height="22" index="1" traits="Button"/>
+                                              <XCUIElementTypeButton type="XCUIElementTypeButton" name="SearchBarSearch.CancelButton" label="Cancel" enabled="true" visible="true" accessible="true" x="358" y="58" width="40" height="30" index="2" traits="Button">
+                                                <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="Cancel" name="Cancel" label="Cancel" enabled="true" visible="false" accessible="false" x="358" y="64" width="40" height="18" index="0" traits="StaticText"/>
+                                              </XCUIElementTypeButton>
+                                            </XCUIElementTypeOther>
+                                          </XCUIElementTypeOther>
+                                          <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="96" width="414" height="40" index="1" traits="">
+                                            <XCUIElementTypeOther type="XCUIElementTypeOther" name="Components.UI.FiltersView" label="Search filters" enabled="true" visible="true" accessible="true" x="0" y="96" width="414" height="40" index="0" traits=""/>
+                                          </XCUIElementTypeOther>
+                                        </XCUIElementTypeOther>
+                                      </XCUIElementTypeOther>
+                                    </XCUIElementTypeOther>
+                                    <XCUIElementTypeOther type="XCUIElementTypeOther" name="SearchViewSwitcherViewController" enabled="true" visible="true" accessible="false" x="0" y="0" width="414" height="896" index="1" traits="">
+                                      <XCUIElementTypeOther type="XCUIElementTypeOther" name="NewMainSERPViewController" enabled="true" visible="true" accessible="false" x="0" y="0" width="414" height="896" index="0" traits="">
+                                        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="414" height="896" index="0" traits=""/>
+                                        <XCUIElementTypeCollectionView type="XCUIElementTypeCollectionView" name="search.results" enabled="true" visible="true" accessible="false" x="0" y="0" width="414" height="896" index="1" traits="">
+                                          <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="false" x="0" y="152" width="414" height="64" index="0" traits="">
+                                            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="152" width="414" height="64" index="0" traits="">
+                                              <XCUIElementTypeButton type="XCUIElementTypeButton" name="Taylor Swift, Verified, Artist, Follow" label="Taylor Swift, Verified, Artist, Follow" enabled="true" visible="true" accessible="false" x="0" y="152" width="414" height="64" index="0" traits="Button">
+                                                <XCUIElementTypeButton type="XCUIElementTypeButton" name="Components.UI.ArtistRowSearch" label="Taylor Swift, Verified, Artist, Follow" enabled="true" visible="true" accessible="true" x="0" y="152" width="414" height="64" index="0" traits="Button"/>
+                                              </XCUIElementTypeButton>
+                                            </XCUIElementTypeOther>
+                                          </XCUIElementTypeCell>
+                                          <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="false" x="0" y="224" width="414" height="32" index="1" traits="">
+                                            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="224" width="414" height="32" index="0" traits="">
+                                              <XCUIElementTypeOther type="XCUIElementTypeOther" name="Featuring Taylor Swift" label="Featuring Taylor Swift" enabled="true" visible="true" accessible="false" x="0" y="224" width="414" height="32" index="0" traits="Header">
+                                                <XCUIElementTypeOther type="XCUIElementTypeOther" name="Components.UI.SectionHeadingSearch" label="Featuring Taylor Swift" enabled="true" visible="true" accessible="true" x="0" y="224" width="414" height="32" index="0" traits="Header"/>
+                                              </XCUIElementTypeOther>
+                                            </XCUIElementTypeOther>
+                                          </XCUIElementTypeCell>
+                                          <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="false" x="0" y="264" width="414" height="169" index="2" traits="">
+                                            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="264" width="414" height="169" index="0" traits="">
+                                              <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="264" width="414" height="169" index="0" traits="">
+                                                <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="264" width="414" height="169" index="0" traits="">
+                                                  <XCUIElementTypeCollectionView type="XCUIElementTypeCollectionView" enabled="true" visible="true" accessible="false" x="0" y="264" width="414" height="169" index="0" traits="">
+                                                    <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="false" x="16" y="264" width="113" height="151" index="0" traits="">
+                                                      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="16" y="264" width="113" height="151" index="0" traits="">
+                                                        <XCUIElementTypeButton type="XCUIElementTypeButton" name="This Is Taylor Swift" label="This Is Taylor Swift" enabled="true" visible="true" accessible="false" x="16" y="264" width="113" height="151" index="0" traits="Button">
+                                                          <XCUIElementTypeButton type="XCUIElementTypeButton" name="Components.UI.RecommendationsCard" label="This Is Taylor Swift" enabled="true" visible="true" accessible="true" x="16" y="264" width="113" height="151" index="0" traits="Button"/>
+                                                        </XCUIElementTypeButton>
+                                                      </XCUIElementTypeOther>
+                                                    </XCUIElementTypeCell>
+                                                    <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="false" x="145" y="264" width="113" height="151" index="1" traits="">
+                                                      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="145" y="264" width="113" height="151" index="0" traits="">
+                                                        <XCUIElementTypeButton type="XCUIElementTypeButton" name="Taylor Swift Radio" label="Taylor Swift Radio" enabled="true" visible="true" accessible="false" x="145" y="264" width="113" height="151" index="0" traits="Button">
+                                                          <XCUIElementTypeButton type="XCUIElementTypeButton" name="Components.UI.RecommendationsCard" label="Taylor Swift Radio" enabled="true" visible="true" accessible="true" x="145" y="264" width="113" height="151" index="0" traits="Button"/>
+                                                        </XCUIElementTypeButton>
+                                                      </XCUIElementTypeOther>
+                                                    </XCUIElementTypeCell>
+                                                    <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="false" x="274" y="264" width="113" height="151" index="2" traits="">
+                                                      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="274" y="264" width="113" height="151" index="0" traits="">
+                                                        <XCUIElementTypeButton type="XCUIElementTypeButton" name="Nouveautés Pop" label="Nouveautés Pop" enabled="true" visible="true" accessible="false" x="274" y="264" width="113" height="151" index="0" traits="Button">
+                                                          <XCUIElementTypeButton type="XCUIElementTypeButton" name="Components.UI.RecommendationsCard" label="Nouveautés Pop" enabled="true" visible="true" accessible="true" x="274" y="264" width="113" height="151" index="0" traits="Button"/>
+                                                        </XCUIElementTypeButton>
+                                                      </XCUIElementTypeOther>
+                                                    </XCUIElementTypeCell>
+                                                    <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="false" x="403" y="264" width="113" height="151" index="3" traits="">
+                                                      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="403" y="264" width="113" height="151" index="0" traits="">
+                                                        <XCUIElementTypeButton type="XCUIElementTypeButton" name="Happy Favorites" label="Happy Favorites" enabled="true" visible="true" accessible="false" x="403" y="264" width="113" height="151" index="0" traits="Button">
+                                                          <XCUIElementTypeButton type="XCUIElementTypeButton" name="Components.UI.RecommendationsCard" label="Happy Favorites" enabled="true" visible="true" accessible="true" x="403" y="264" width="113" height="151" index="0" traits="Button"/>
+                                                        </XCUIElementTypeButton>
+                                                      </XCUIElementTypeOther>
+                                                    </XCUIElementTypeCell>
+                                                    <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Vertical scroll bar, 4 pages" label="Vertical scroll bar, 4 pages" enabled="true" visible="true" accessible="false" x="381" y="264" width="30" height="169" index="4" traits="Adjustable">
+                                                      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="408" y="225" width="3" height="36" index="0" traits=""/>
+                                                    </XCUIElementTypeOther>
+                                                    <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Vertical scroll bar, 4 pages" label="Vertical scroll bar, 4 pages" enabled="true" visible="true" accessible="false" x="381" y="264" width="30" height="169" index="5" traits="Adjustable">
+                                                      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="408" y="225" width="3" height="36" index="0" traits=""/>
+                                                    </XCUIElementTypeOther>
+                                                  </XCUIElementTypeCollectionView>
+                                                </XCUIElementTypeOther>
+                                              </XCUIElementTypeOther>
+                                            </XCUIElementTypeOther>
+                                          </XCUIElementTypeCell>
+                                          <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="false" x="0" y="433" width="414" height="64" index="3" traits="">
+                                            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="433" width="414" height="64" index="0" traits="">
+                                              <XCUIElementTypeButton type="XCUIElementTypeButton" name="The Fate of Ophelia, Song, Taylor Swift" label="The Fate of Ophelia, Song, Taylor Swift" enabled="true" visible="true" accessible="false" x="0" y="433" width="414" height="64" index="0" traits="Button, StartsMediaSession">
+                                                <XCUIElementTypeButton type="XCUIElementTypeButton" name="Components.UI.TrackRowSearch" label="The Fate of Ophelia, Song, Taylor Swift" enabled="true" visible="true" accessible="true" x="0" y="433" width="414" height="64" index="0" traits="Button, StartsMediaSession"/>
+                                              </XCUIElementTypeButton>
+                                            </XCUIElementTypeOther>
+                                          </XCUIElementTypeCell>
+                                          <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="false" x="0" y="497" width="414" height="64" index="4" traits="">
+                                            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="497" width="414" height="64" index="0" traits="">
+                                              <XCUIElementTypeButton type="XCUIElementTypeButton" name="The Life of a Showgirl, Explicit, Album, Taylor Swift" label="The Life of a Showgirl, Explicit, Album, Taylor Swift" enabled="true" visible="true" accessible="false" x="0" y="497" width="414" height="64" index="0" traits="Button">
+                                                <XCUIElementTypeButton type="XCUIElementTypeButton" name="Components.AlbumRowSearch" label="The Life of a Showgirl, Explicit, Album, Taylor Swift" enabled="true" visible="true" accessible="true" x="0" y="497" width="414" height="64" index="0" traits="Button"/>
+                                              </XCUIElementTypeButton>
+                                            </XCUIElementTypeOther>
+                                          </XCUIElementTypeCell>
+                                          <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="false" x="0" y="561" width="414" height="64" index="5" traits="">
+                                            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="561" width="414" height="64" index="0" traits="">
+                                              <XCUIElementTypeButton type="XCUIElementTypeButton" name="Shake It Off, Song, Taylor Swift" label="Shake It Off, Song, Taylor Swift" enabled="true" visible="true" accessible="false" x="0" y="561" width="414" height="64" index="0" traits="Button, StartsMediaSession">
+                                                <XCUIElementTypeButton type="XCUIElementTypeButton" name="Components.UI.TrackRowSearch" label="Shake It Off, Song, Taylor Swift" enabled="true" visible="true" accessible="true" x="0" y="561" width="414" height="64" index="0" traits="Button, StartsMediaSession"/>
+                                              </XCUIElementTypeButton>
+                                            </XCUIElementTypeOther>
+                                          </XCUIElementTypeCell>
+                                          <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="false" x="0" y="625" width="414" height="64" index="6" traits="">
+                                            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="625" width="414" height="64" index="0" traits="">
+                                              <XCUIElementTypeButton type="XCUIElementTypeButton" name="Taylor Swift, Verified, Profile" label="Taylor Swift, Verified, Profile" enabled="true" visible="true" accessible="false" x="0" y="625" width="414" height="64" index="0" traits="Button">
+                                                <XCUIElementTypeButton type="XCUIElementTypeButton" name="Components.UI.ProfileRowSearch" label="Taylor Swift, Verified, Profile" enabled="true" visible="true" accessible="true" x="0" y="625" width="414" height="64" index="0" traits="Button"/>
+                                              </XCUIElementTypeButton>
+                                            </XCUIElementTypeOther>
+                                          </XCUIElementTypeCell>
+                                          <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="false" x="0" y="689" width="414" height="64" index="7" traits="">
+                                            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="689" width="414" height="64" index="0" traits="">
+                                              <XCUIElementTypeButton type="XCUIElementTypeButton" name="BEST OF TAYLOR SWIFT💚HITS, Playlist" label="BEST OF TAYLOR SWIFT💚HITS, Playlist" enabled="true" visible="true" accessible="false" x="0" y="689" width="414" height="64" index="0" traits="Button">
+                                                <XCUIElementTypeButton type="XCUIElementTypeButton" name="Components.PlaylistRowSearchComplex" label="BEST OF TAYLOR SWIFT💚HITS, Playlist" enabled="true" visible="true" accessible="true" x="0" y="689" width="414" height="64" index="0" traits="Button"/>
+                                              </XCUIElementTypeButton>
+                                            </XCUIElementTypeOther>
+                                          </XCUIElementTypeCell>
+                                          <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="false" x="0" y="753" width="414" height="64" index="8" traits="">
+                                            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="753" width="414" height="64" index="0" traits="">
+                                              <XCUIElementTypeButton type="XCUIElementTypeButton" name="Adele, Verified, Artist, Follow" label="Adele, Verified, Artist, Follow" enabled="true" visible="true" accessible="false" x="0" y="753" width="414" height="64" index="0" traits="Button">
+                                                <XCUIElementTypeButton type="XCUIElementTypeButton" name="Components.UI.ArtistRowSearch" label="Adele, Verified, Artist, Follow" enabled="true" visible="true" accessible="true" x="0" y="753" width="414" height="64" index="0" traits="Button"/>
+                                              </XCUIElementTypeButton>
+                                            </XCUIElementTypeOther>
+                                          </XCUIElementTypeCell>
+                                          <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="false" accessible="false" x="0" y="817" width="414" height="64" index="9" traits="">
+                                            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="817" width="414" height="64" index="0" traits="">
+                                              <XCUIElementTypeButton type="XCUIElementTypeButton" name="Blank Space, Song, Taylor Swift" label="Blank Space, Song, Taylor Swift" enabled="true" visible="false" accessible="false" x="0" y="817" width="414" height="64" index="0" traits="Button, StartsMediaSession">
+                                                <XCUIElementTypeButton type="XCUIElementTypeButton" name="Components.UI.TrackRowSearch" label="Blank Space, Song, Taylor Swift" enabled="true" visible="false" accessible="true" x="0" y="817" width="414" height="64" index="0" traits="Button, StartsMediaSession"/>
+                                              </XCUIElementTypeButton>
+                                            </XCUIElementTypeOther>
+                                          </XCUIElementTypeCell>
+                                          <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="false" accessible="false" x="0" y="881" width="414" height="64" index="10" traits="">
+                                            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="881" width="414" height="64" index="0" traits="">
+                                              <XCUIElementTypeButton type="XCUIElementTypeButton" name="Lana Del Rey, Verified, Artist, Follow" label="Lana Del Rey, Verified, Artist, Follow" enabled="true" visible="false" accessible="false" x="0" y="881" width="414" height="64" index="0" traits="Button">
+                                                <XCUIElementTypeButton type="XCUIElementTypeButton" name="Components.UI.ArtistRowSearch" label="Lana Del Rey, Verified, Artist, Follow" enabled="true" visible="false" accessible="true" x="0" y="881" width="414" height="64" index="0" traits="Button"/>
+                                              </XCUIElementTypeButton>
+                                            </XCUIElementTypeOther>
+                                          </XCUIElementTypeCell>
+                                          <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Vertical scroll bar, 3 pages" label="Vertical scroll bar, 3 pages" enabled="true" visible="true" accessible="false" x="381" y="144" width="30" height="605" index="11" traits="Adjustable">
+                                            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="408" y="147" width="3" height="362" index="0" traits=""/>
+                                          </XCUIElementTypeOther>
+                                          <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Horizontal scroll bar, 1 page" label="Horizontal scroll bar, 1 page" enabled="true" visible="true" accessible="false" x="35" y="716" width="344" height="30" index="12" traits="Adjustable">
+                                            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="38" y="743" width="338" height="3" index="0" traits=""/>
+                                          </XCUIElementTypeOther>
+                                          <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Vertical scroll bar, 3 pages" label="Vertical scroll bar, 3 pages" enabled="true" visible="true" accessible="false" x="381" y="144" width="30" height="605" index="13" traits="Adjustable">
+                                            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="408" y="147" width="3" height="362" index="0" traits=""/>
+                                          </XCUIElementTypeOther>
+                                          <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Horizontal scroll bar, 1 page" label="Horizontal scroll bar, 1 page" enabled="true" visible="true" accessible="false" x="35" y="716" width="344" height="30" index="14" traits="Adjustable">
+                                            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="38" y="743" width="338" height="3" index="0" traits=""/>
+                                          </XCUIElementTypeOther>
+                                        </XCUIElementTypeCollectionView>
+                                      </XCUIElementTypeOther>
+                                    </XCUIElementTypeOther>
+                                  </XCUIElementTypeOther>
+                                </XCUIElementTypeOther>
+                              </XCUIElementTypeOther>
+                            </XCUIElementTypeOther>
+                          </XCUIElementTypeOther>
+                        </XCUIElementTypeOther>
+                      </XCUIElementTypeOther>
+                      <XCUIElementTypeTabBar type="XCUIElementTypeTabBar" name="tabs-container-view-identifier" label="Tab Bar" enabled="true" visible="true" accessible="false" x="0" y="813" width="414" height="83" index="1" traits="">
+                        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="414" height="896" index="0" traits="">
+                          <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="414" height="896" index="0" traits="">
+                            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="701" width="414" height="195" index="0" traits=""/>
+                          </XCUIElementTypeOther>
+                        </XCUIElementTypeOther>
+                        <XCUIElementTypeButton type="XCUIElementTypeButton" name="tabbar-item-home" label="Home" enabled="true" visible="true" accessible="true" x="2" y="814" width="100" height="48" index="1" traits="Button"/>
+                        <XCUIElementTypeButton type="XCUIElementTypeButton" value="1" name="tabbar-item-find" label="Search" enabled="true" visible="true" accessible="true" x="106" y="814" width="99" height="48" index="2" traits="Selected, Button"/>
+                        <XCUIElementTypeButton type="XCUIElementTypeButton" name="tabbar-item-collection" label="Your Library" enabled="true" visible="true" accessible="true" x="209" y="814" width="100" height="48" index="3" traits="Button"/>
+                        <XCUIElementTypeButton type="XCUIElementTypeButton" name="tabbar-item-internal-playlist-creation-container" label="Create" enabled="true" visible="true" accessible="true" x="313" y="814" width="99" height="48" index="4" traits="Button"/>
+                      </XCUIElementTypeTabBar>
+                    </XCUIElementTypeOther>
+                  </XCUIElementTypeOther>
+                </XCUIElementTypeOther>
+                <XCUIElementTypeOther type="XCUIElementTypeOther" name="barAttachmentContainerViewController container" enabled="true" visible="true" accessible="false" x="0" y="749" width="414" height="56" index="1" traits="">
+                  <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="749" width="414" height="56" index="0" traits="">
+                    <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="749" width="414" height="56" index="0" traits="">
+                      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="8" y="749" width="398" height="56" index="0" traits="">
+                        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="8" y="749" width="398" height="8" index="0" traits="">
+                          <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="8" y="749" width="398" height="8" index="0" traits=""/>
+                        </XCUIElementTypeOther>
+                        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="8" y="749" width="398" height="56" index="1" traits=""/>
+                        <XCUIElementTypeOther type="XCUIElementTypeOther" name="SPTNowPlayingBar" enabled="true" visible="true" accessible="false" x="8" y="749" width="398" height="56" index="2" traits="">
+                          <XCUIElementTypeOther type="XCUIElementTypeOther" name="now-playing-bar-content" enabled="true" visible="true" accessible="false" x="8" y="749" width="398" height="56" index="0" traits="">
+                            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="8" y="749" width="398" height="56" index="0" traits=""/>
+                            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="56" y="749" width="256" height="56" index="1" traits="">
+                              <XCUIElementTypeOther type="XCUIElementTypeOther" name="Components.UI.ContentFadeBackgroundNowPlayingBar" enabled="true" visible="true" accessible="false" x="56" y="749" width="256" height="56" index="0" traits="">
+                                <XCUIElementTypeCollectionView type="XCUIElementTypeCollectionView" enabled="true" visible="true" accessible="false" x="56" y="749" width="256" height="56" index="0" traits="Adjustable">
+                                  <XCUIElementTypeCell type="XCUIElementTypeCell" name="now-playing-bar-page" label="Laal Pari (From &quot;Housefull 5&quot;), Yo Yo Honey Singh, Simar Kaur, Alfaaz" enabled="true" visible="true" accessible="true" x="56" y="749" width="256" height="56" index="0" traits="Button">
+                                    <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="56" y="749" width="256" height="56" index="0" traits="">
+                                      <XCUIElementTypeOther type="XCUIElementTypeOther" name="Components.UI.PageInformationUnitNowPlayingBar" label="Laal Pari (From &quot;Housefull 5&quot;), Yo Yo Honey Singh, Simar Kaur, Alfaaz" enabled="true" visible="true" accessible="false" x="64" y="759" width="248" height="36" index="0" traits="">
+                                        <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="Laal Pari (From &quot;Housefull 5&quot;)" name="Encore.MarqueeLabel" label="Laal Pari (From &quot;Housefull 5&quot;)" enabled="true" visible="true" accessible="false" x="64" y="759" width="248" height="18" index="0" traits="StaticText"/>
+                                        <XCUIElementTypeOther type="XCUIElementTypeOther" name="Encore.StackView" enabled="true" visible="true" accessible="false" x="64" y="777" width="248" height="18" index="1" traits="">
+                                          <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="Yo Yo Honey Singh, Simar Kaur, Alfaaz" name="Encore.MarqueeLabel" label="Yo Yo Honey Singh, Simar Kaur, Alfaaz" enabled="true" visible="true" accessible="false" x="64" y="777" width="248" height="18" index="0" traits="StaticText"/>
+                                        </XCUIElementTypeOther>
+                                      </XCUIElementTypeOther>
+                                    </XCUIElementTypeOther>
+                                  </XCUIElementTypeCell>
+                                  <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Vertical scroll bar, 2 pages" label="Vertical scroll bar, 2 pages" enabled="true" visible="false" accessible="false" x="279" y="749" width="30" height="56" index="1" traits="Adjustable">
+                                    <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="306" y="710" width="3" height="36" index="0" traits=""/>
+                                  </XCUIElementTypeOther>
+                                </XCUIElementTypeCollectionView>
+                              </XCUIElementTypeOther>
+                            </XCUIElementTypeOther>
+                            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="312" y="757" width="94" height="40" index="2" traits="">
+                              <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="312" y="757" width="88" height="40" index="0" traits="">
+                                <XCUIElementTypeButton type="XCUIElementTypeButton" name="now-playing-bar-connect-button" label="Connect to a device" enabled="true" visible="true" accessible="true" x="312" y="757" width="40" height="40" index="0" traits="Button">
+                                  <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" enabled="true" visible="false" accessible="false" x="312" y="757" width="0" height="0" index="0" traits="StaticText"/>
+                                  <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" enabled="true" visible="false" accessible="false" x="312" y="757" width="0" height="0" index="1" traits="StaticText"/>
+                                </XCUIElementTypeButton>
+                                <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="360" y="757" width="40" height="40" index="1" traits="">
+                                  <XCUIElementTypeButton type="XCUIElementTypeButton" name="now-playing-bar-play-button" label="Play" enabled="true" visible="true" accessible="true" x="360" y="757" width="40" height="40" index="0" traits="Button"/>
+                                </XCUIElementTypeOther>
+                              </XCUIElementTypeOther>
+                            </XCUIElementTypeOther>
+                            <XCUIElementTypeOther type="XCUIElementTypeOther" name="now-plaging-bar-connect-content" enabled="true" visible="false" accessible="false" x="56" y="773" width="30" height="28" index="3" traits=""/>
+                            <XCUIElementTypeOther type="XCUIElementTypeOther" name="now-playing-bar-duration" enabled="true" visible="true" accessible="false" x="16" y="803" width="382" height="2" index="4" traits="">
+                              <XCUIElementTypeOther type="XCUIElementTypeOther" name="Components.UI.DurationUnitNowPlayingBar" enabled="true" visible="true" accessible="false" x="16" y="803" width="382" height="2" index="0" traits="">
+                                <XCUIElementTypeSlider type="XCUIElementTypeSlider" value="18 seconds of 4 minutes, 16 seconds" name="SPTNowPlayingSliderV2" label="Track position" enabled="false" visible="true" accessible="true" x="14" y="803" width="386" height="2" index="0" traits="NotEnabled"/>
+                              </XCUIElementTypeOther>
+                            </XCUIElementTypeOther>
+                          </XCUIElementTypeOther>
+                        </XCUIElementTypeOther>
+                      </XCUIElementTypeOther>
+                    </XCUIElementTypeOther>
+                  </XCUIElementTypeOther>
+                </XCUIElementTypeOther>
+              </XCUIElementTypeOther>
+            </XCUIElementTypeOther>
+          </XCUIElementTypeOther>
+        </XCUIElementTypeOther>
+      </XCUIElementTypeOther>
+      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="0" width="414" height="896" index="1" traits=""/>
+      <XCUIElementTypeOther type="XCUIElementTypeOther" name="MainWindowAnimationView" enabled="true" visible="true" accessible="false" x="0" y="0" width="414" height="896" index="2" traits=""/>
+    </XCUIElementTypeWindow>
+    <XCUIElementTypeWindow type="XCUIElementTypeWindow" enabled="true" visible="false" accessible="false" x="0" y="0" width="414" height="896" index="1" traits="">
+      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="0" width="414" height="896" index="0" traits="">
+        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="0" width="414" height="896" index="0" traits=""/>
+      </XCUIElementTypeOther>
+    </XCUIElementTypeWindow>
+  </XCUIElementTypeApplication>
+</AppiumAUT>
